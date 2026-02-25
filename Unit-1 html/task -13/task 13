@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<HTML>
+    <head>
+        <body>
+<form>
+
+<select>
+    <option>India</option>
+    <option>USA</option>
+    <option>UK</option>
+</select><br><br>
+
+<textarea rows="4" cols="30">
+Enter your message
+</textarea>
+
+</form>
+
+        </body>
+    </head>
+</HTML>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form>
+    Name: <input type="text" placeholder="Enter name" required><br><br>
+    Email: <input type="email" placeholder="Enter email"><br><br>
+    Age: <input type="number" placeholder="enter number"><br><br>
+    Date: <input type="date" ><br><br>
+
+    <input type="submit">
+    <input type="reset">
+</form>
+
+</body>
+</html>

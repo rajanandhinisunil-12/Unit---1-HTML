@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<HTML>
+    <head>
+        <body>
+<form>
+    Gender:<br>
+    <input type="radio" name="g"> Male
+    <input type="radio" name="g"> Female<br><br>
+
+    Skills:<br>
+    <input type="checkbox"> HTML
+    <input type="checkbox"> CSS
+</form>
+        </body>
+    </head>
+</HTML>

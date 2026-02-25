@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form>
+    <fieldset>
+        <legend>Login</legend>
+        Username: <input type="text" required><br><br>
+        Password: <input type="password" required>
+    </fieldset>
+</form>
+
+</body>
+</html>

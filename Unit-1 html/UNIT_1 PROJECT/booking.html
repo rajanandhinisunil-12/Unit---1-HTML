@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hotel Booking – King Hotel</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+
+<h2 align="center">Book Your Stay at King Hotel</h2>
+
+<form action="Booking confm.html" method="get">
+
+    <fieldset>
+        <legend>Guest Details</legend>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone" required><br><br>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend>Booking Details</legend>
+
+        <label>Check-in Date:</label><br>
+        <input type="date" name="checkin" required><br><br>
+
+        <label>Check-out Date:</label><br>
+        <input type="date" name="checkout" required><br><br>
+
+        <label>Room Type:</label><br>
+        <select name="room" required>
+            <option>Deluxe Room</option>
+            <option>Executive Room</option>
+            <option>Suite Room</option>
+            <option>Standard Room</option>
+        </select><br><br>
+
+        <label>Adults:</label><br>
+        <input type="number" name="adults" min="1" required><br><br>
+
+        <label>Children:</label><br>
+        <input type="number" name="children" min="0"><br><br>
+    </fieldset>
+
+    <br>
+
+    <center>
+        <input type="submit" value="Confirm Booking">
+    </center>
+
+</form>
+
+</body>
+</html>
